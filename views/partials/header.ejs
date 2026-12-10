@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= typeof title !== 'undefined' ? title + ' | ProyectoBlog' : 'ProyectoBlog' %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+<header class="cabecera">
+  <a class="logo" href="/">ProyectoBlog</a>
+  <nav class="menu" aria-label="Principal">
+    <a href="/">Inicio</a>
+    <% (typeof categorias !== 'undefined' ? categorias : []).forEach(function (c) { %>
+      <a href="/categoria/<%= encodeURIComponent(c) %>"><%= c %></a>
+    <% }) %>
+  </nav>
+</header>
