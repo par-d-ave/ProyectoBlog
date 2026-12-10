@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+<main class="contenedor">
+  <article class="post">
+    <h1><%= post.titulo %></h1>
+    <p class="meta">
+      <span class="categoria"><%= post.categoria %></span>
+      <time datetime="<%= post.fecha %>"><%= new Date(post.fecha).toLocaleDateString('es-ES') %></time>
+    </p>
+    <img src="<%= post.imagen %>" alt="<%= post.titulo %>">
+    <div class="contenido">
+      <%- post.contenido %>
+    </div>
+    <p><a href="/">&larr; Volver al inicio</a></p>
+  </article>
+</main>
+<%- include('partials/footer') %>
