@@ -1,0 +1,11 @@
+<article class="tarjeta">
+  <img src="<%= post.imagen %>" alt="<%= post.titulo %>" loading="lazy">
+  <div class="tarjeta-cuerpo">
+    <p class="meta">
+      <span class="categoria"><%= post.categoria %></span>
+      <time datetime="<%= post.fecha %>"><%= new Date(post.fecha).toLocaleDateString('es-ES') %></time>
+    </p>
+    <h2><a href="/detalle/<%= post.id %>"><%= post.titulo %></a></h2>
+    <p><%= post.resumen %></p>
+  </div>
+</article>
