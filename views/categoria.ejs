@@ -1,0 +1,11 @@
+<%- include('partials/header') %>
+<main class="contenedor">
+  <h1>Categoria: <%= categoria %></h1>
+  <section class="rejilla">
+    <% posts.forEach(function (post) { %>
+      <%- include('partials/tarjeta', { post: post }) %>
+    <% }) %>
+  </section>
+  <p><a href="/">&larr; Volver al inicio</a></p>
+</main>
+<%- include('partials/footer') %>
